@@ -42,11 +42,11 @@ virtuaalikone voi käyttää aiemmin luotua levyä(2) tai se voidaan luoda myöh
 ![image](https://github.com/user-attachments/assets/8420647b-c848-4fcb-8af2-e7048efc9069)
 
 lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusmedia löytyy. Usein on järkevää  valita myöhemmin tapahtuva asennus(1). asennuksen voi tehdä myös oikealta DVD asemalta tai ISO-tiedostosta (2), levykkeeltä (3) tai verkon asennuspalvelimelta (4)
-´´
+´´´´
 Name: Helpdesk
 Generation: Generation 2
 Memory: 4096 MB
 Network: NatSwitch
 Hard Disk: D:\Hyper-V\Helpdesk.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed from M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso
-´´
+´´´´
