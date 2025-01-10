@@ -26,4 +26,4 @@ Nykyaikaiset Käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtua
 
 ![image](https://github.com/user-attachments/assets/0f8ff2b3-fc26-499d-ba3a-ea932ab48022)
 
-Määritellään tarvittavam keskusmuistin minimimäärä ja mahdollistetaan muistin kasvatus, tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai suositukset
+Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan muistin kasvatus, tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai suositukset.
