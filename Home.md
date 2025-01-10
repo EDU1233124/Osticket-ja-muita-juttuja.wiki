@@ -32,3 +32,9 @@ Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan mui
 
 Valitaan tarkoitukseen soveltuva virtuaalikyjin `bridget´ verkko mahdollistaa virtuaalikoneen kytkemisen suoraan  todelliseen lähiverkkoon. virtuaalikoneelle on silloin annettava oikeassa verkossa toimivat IP-asetukset.´NatSwitch´mahdollistaa sen, etä virtuaalikoneella on jokin muu kuin oikean verkon IP-osoite. Kun kone  liikenneö internettiin, sen  IP-osoitteeb tilalle annetaan oikean koneen IP-osoite.`default Switch´-asetutsta voi kokeilla, mikäli  ´NatSwitch´-asetuksella ei saa yhteyttä internettiin.
 
+![image](https://github.com/user-attachments/assets/6770a3d2-3628-472b-b9ce-d5fd6fa7e9c2)
+
+Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin virtuaalikone (1) tai
+virtuaalikone voi käyttää aiemmin luotua levyä(2) tai se voidaan luoda myöhemmin(3)
+
+> :warning: Oletuksena kiintolevyn koko on 127GB, levyn koko OSTicketille voi olla esim 20GB
