@@ -20,3 +20,10 @@ DVD-asema  `M:\inx\debian-12.7.0-amd64-netinst.iso`
 ![image](https://github.com/user-attachments/assets/0f075858-3cac-43b5-8f84-b018b22e9609)
  Nimetään virtuaalikone (1) valitaan tallennus sijainti (2) jatka(3)
 
+![image](https://github.com/user-attachments/assets/1830a324-4d06-4136-9232-d6dfd0e31b82)
+
+Nykyaikaiset Käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtuaalikoneille(generation 2)
+
+![image](https://github.com/user-attachments/assets/0f8ff2b3-fc26-499d-ba3a-ea932ab48022)
+
+Määritellään tarvittavam keskusmuistin minimimäärä ja mahdollistetaan muistin kasvatus, tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai suositukset
