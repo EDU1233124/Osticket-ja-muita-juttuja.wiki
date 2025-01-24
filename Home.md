@@ -55,3 +55,6 @@ Operating System: Will be installed from M:\lnx\Debian\debian-12.7.0-amd64-netin
 muuta UEFIksi(1)
 
 > :warning:DVD-asema ei toimi, jos asennusmedia lisätään jälkikäteen. Valitse siis asennusmedian sijainti ennen virtuaalikoneen käynnistämistä
+
+![mmc_2av1v9X4PB](https://github.com/user-attachments/assets/ee28c85d-3294-4fd3-8b25-d249f0a00f9c)
+
