@@ -18,9 +18,23 @@ Koneen palveluihin lisättiin  **SSH**-Palvelin. muutoin asnnus tehtiin oletusas
 
 Koneen asennuksen jälkeen lisättiin ensimmäinen kääyttäjä sudoers-ryhmään
 
-Lisäyksen voi tehdä  Debian 12 versiossa 
+Lisäyksen voi tehdä  Debian 12 versiossa useilla eri tavoilla https://docs.vultr.com/how-to-install-nginx-webserver-on-debian-12
 
 ```shell
 su -
 adduser edu sudo
 
+###NGINX_palvelun asennus 
+
+Web-palvelu asennetaan seuraavia komentoja käyttämällä
+` apt update
+` apt install nginx
+`systemctl enable nginx 
+```
+viimeinen komento tekee web-palvelimesta automaattisesti käynistyvän  `systemctl`-komennoilla
+käynnistetään ja sammutetaan palveluita
+
+* `systemctl status nginx`näyttää palvelimen tilan ja sen käyttämät resurssit
+* `systemctl stop nginx`pysäyttää palvelimen 
+* `systemctl start nginx`käynnistää palvelimen
+* `systemctl restart nginx`käynnistää palvelimen uudelleen . käytetään päivitysten yhteydessä.
