@@ -12,3 +12,7 @@ Koneelle määritellään kiinteä IP-osoite `192.168.222.80/24` . Muut asetukse
 Reititin |192.168.222.1
 DNS-palvelin 1 | 10.66.0.2
 DSN-palvelin 2 | 10.66.0.3
+
+
+Koneen palveluihin lisättiin  **SSH**-Palvelin. muutoin asnnus tehtiin oletusasetuksin
+
