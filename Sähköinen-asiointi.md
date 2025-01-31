@@ -16,3 +16,11 @@ DSN-palvelin 2 | 10.66.0.3
 
 Koneen palveluihin lisättiin  **SSH**-Palvelin. muutoin asnnus tehtiin oletusasetuksin
 
+Koneen asennuksen jälkeen lisättiin ensimmäinen kääyttäjä sudoers-ryhmään
+
+Lisäyksen voi tehdä  Debian 12 versiossa 
+
+```shell
+su -
+adduser edu sudo
+
