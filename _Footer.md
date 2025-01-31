@@ -1,0 +1,1 @@
+Jos tulee bad archive mirror error niin siihen voi  domain nimen poistaminen
