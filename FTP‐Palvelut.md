@@ -6,4 +6,7 @@ Suojattu FTP-siirto (SFTP) edellyttää SSH-palvelun asentamisen. Se on asennett
 
 FTP-palvelimen käyttöoikeuksien määrittely helpottuu, kun ne annetaan ryhmälle. Ryhmän voi luoda esim. seuraavasti: `groupadd contentcreators
 
-Seuraavaksi luodaan käyttäjätunnus ja liitetään se tähän ryhmään. Tyypillisesti käyttäjä ainoastaan siirtää tiedostoja omalta työasemaltaan palvelimemlle, jolloin hänelle luodaan tunnus, jolla ei voi kirjautua suoraan palvelimelle
+Seuraavaksi luodaan käyttäjätunnus ja liitetään se tähän ryhmään. Tyypillisesti käyttäjä ainoastaan siirtää tiedostoja omalta työasemaltaan palvelimemlle, jolloin hänelle luodaan tunnus, jolla ei voi kirjautua suoraan palvelimelle.
+
+`useradd -m -G contentcreators -s /usr/sbin/nologin creator1` . Seuraavaksi määritellään salasana ko.
+käyttäjälle komennoilla `passwd creator1` ja annetaan salanaksi Q2werty
