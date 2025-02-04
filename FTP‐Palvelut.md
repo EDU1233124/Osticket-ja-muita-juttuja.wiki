@@ -9,7 +9,7 @@ FTP-palvelimen käyttöoikeuksien määrittely helpottuu, kun ne annetaan ryhmä
 Seuraavaksi luodaan käyttäjätunnus ja liitetään se tähän ryhmään. Tyypillisesti käyttäjä ainoastaan siirtää tiedostoja omalta työasemaltaan palvelimemlle, jolloin hänelle luodaan tunnus, jolla ei voi kirjautua suoraan palvelimelle.
 
 `useradd -m -G contentcreators -s /usr/sbin/nologin creator1` . Seuraavaksi määritellään salasana ko.
-käyttäjälle komennoilla `passwd creator1` ja annetaan salanaksi Q2werty
+käyttäjälle komennoilla `passwd creator1` ja annetaan salanaksi Q2werty`
 
 #Restric commands to SFTP only
 ForceCommand internal.sftp
