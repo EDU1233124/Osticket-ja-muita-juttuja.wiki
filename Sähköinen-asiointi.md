@@ -38,3 +38,16 @@ käynnistetään ja sammutetaan palveluita
 * `systemctl stop nginx`pysäyttää palvelimen 
 * `systemctl start nginx`käynnistää palvelimen
 * `systemctl restart nginx`käynnistää palvelimen uudelleen . käytetään päivitysten yhteydessä.
+
+### Webmin-hallinta
+Sivujen päivittämistä ja tiedostojen siirtoa helpottamaan asennettiin **Webmin** sovellus:
+curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
+
+```shell 
+apt install curl
+curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
+sh setup-repos.sh
+apt-get install  --install-recomends webmin usermin
+systemctl enable webmin
+systemctl start nginx
+systemctl status nginx
