@@ -51,3 +51,8 @@ apt-get install  --install-recomends webmin usermin
 systemctl enable webmin
 systemctl start nginx
 systemctl status nginx
+
+webmin-palvekuubn päästään todellisen koneen selaimella osoitteessa `http://192.168.222.80:10000`
+palveluun voi kirjautua pääkäyttötunnuksella `root`. työkalun avulla voidaan suorittaa palvelimen pääkäyttöön liittyvät tehtävät graafisesta käyttöliittymästä käsin. 
+web-sivujen
+
