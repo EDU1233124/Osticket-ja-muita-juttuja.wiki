@@ -1,0 +1,15 @@
+# PostgreSQL
+Web-palvelimen taustapalveluiden tuottamiseen tarvitaan tietokantapalvelin **PostgredSQL** ja sen 
+**PostGIS**-laajennus ovat useimpien paikkatietoja tarjoavien sovellusten taustalla. PostgreSQL-palvelimne
+voi asentaa Webmin-hallintasovelluksen avulla. ainoastaan pääkäyttäjän salasana pitää määritellä erikseen joko komentoriviltä tai usermin-työkalulla.
+
+Palvelimen asennus käynistetään avaamalla `Un-used modules`ja valitsemalla sieltä PostgreSQL Server.
+asennuksen jälkeen lisätään vielä mahdolliset puuttuvat `perl`-moduulit, jos asennus ilmoittaa niiden puuttuvan. ilmoituskentässä on painike, joka suorittaa niiden asenuksen.
+
+Tämän jälkeen annetaan pääkäyttötunnukselle `postgres`salasanaksi Esim `Q2werty` ja tallennetaan käyttäjätiedot. ulkopuoliset yhteydet sallitaan `Allowed Host`-painikkeella lisäämällä verkko 192.168.222.0/24 sallitujen koneiden listaan. Kaikkikäyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin
+ja salasanat salakirjoitetaan MD5-algoritmilla (Message Digest Version 5).tämä luo rivin `Host all all 192.168.222.0/24 md5`tiedostoon `pg_hba.conf`.
+PostgreSQW v. 15 ei kuitenkaan kuuntele oletuksena muita verkkokortteja kuin `127.0.0.1`-korttia. Jos halutaan, että kone kuuntelee kaikkia verkkokortteja 
+lisätään rivi `listen_addresses = '*' `tiedostoon `postgresql.conf`. Debian-asennuksessa tiedosto löytyy `/etc/postgresql/15/main`. -hakemistossa
+![firefox_c3kM9RMHJt](https://github.com/user-attachments/assets/0dae86f4-4d9d-44c5-a315-8f8947be6cb2)
+
+HUOM!!! kun `.conf -tiedostoja on muokattu,palvelin on käynistettä uudelleen webmini stop ja star painikkeiden avulla
