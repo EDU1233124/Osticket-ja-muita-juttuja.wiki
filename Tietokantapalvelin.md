@@ -6,7 +6,11 @@ voi asentaa Webmin-hallintasovelluksen avulla. ainoastaan pääkäyttäjän sala
 Palvelimen asennus käynistetään avaamalla `Un-used modules`ja valitsemalla sieltä PostgreSQL Server.
 asennuksen jälkeen lisätään vielä mahdolliset puuttuvat `perl`-moduulit, jos asennus ilmoittaa niiden puuttuvan. ilmoituskentässä on painike, joka suorittaa niiden asenuksen.
 
-Tämän jälkeen annetaan pääkäyttötunnukselle `postgres`salasanaksi Esim `Q2werty` ja tallennetaan käyttäjätiedot. ulkopuoliset yhteydet sallitaan `Allowed Host`-painikkeella lisäämällä verkko 192.168.222.0/24 sallitujen koneiden listaan. Kaikkikäyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin
+Tämän jälkeen annetaan pääkäyttötunnukselle `postgres`salasanaksi Esim `Q2werty` ja tallennetaan käyttäjätiedot. ulkopuoliset yhteydet sallitaan `Allowed Host`-painikkeella lisäämällä verkko 192.168.222.0/24 sallitujen koneiden listaan.
+![firefox_2KJ22CRjgx](https://github.com/user-attachments/assets/1db17dd1-3d37-4563-8d63-b37d4006c5fc)
+
+
+ Kaikkikäyttäjät pääsevät näistä osoitteista kaikkiin tietokantoihin
 ja salasanat salakirjoitetaan MD5-algoritmilla (Message Digest Version 5).tämä luo rivin `Host all all 192.168.222.0/24 md5`tiedostoon `pg_hba.conf`.
 PostgreSQW v. 15 ei kuitenkaan kuuntele oletuksena muita verkkokortteja kuin `127.0.0.1`-korttia. Jos halutaan, että kone kuuntelee kaikkia verkkokortteja 
 lisätään rivi `listen_addresses = '*' `tiedostoon `postgresql.conf`. Debian-asennuksessa tiedosto löytyy `/etc/postgresql/15/main`. -hakemistossa
