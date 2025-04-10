@@ -18,7 +18,7 @@ lisätään rivi `listen_addresses = '*' `tiedostoon `postgresql.conf`. Debian-a
 
 HUOM!!! kun `.conf -tiedostoja on muokattu,palvelin on käynistettä uudelleen webmini stop ja star painikkeiden avulla
 
-#Hallintatyökalujen asentaminen
+# Hallintatyökalujen asentaminen
 
 Windows-asemaan asennetaan **PG admin4 [tästä osoitteesta](https://www.pgadmin.org/download/pgadmin-4-windows/).
 Jos koneessa on ennestään hallinta ohjelma se kannattaa poistaa kokonaisuudessaan ennen uuden version asentamista.
