@@ -25,4 +25,11 @@ Jos koneessa on ennestään hallinta ohjelma se kannattaa poistaa kokonaisuudess
 suunnittelua varten asennetaan sql power architect - sovellus [tästä linkistä](https://bestofbi.com/architect-download/).koska itse palvelin on asennettu debian -alustalle tarvitaan Windows-ajurit. Java Database connector (JDBC)** ajurit mahdollistavat SQL power Artcitech -sovelluksen ja dBeaver** -monitietokantasovelluksen käyttämisen. Ajurit ladataan [Tästä](https://jdbc.postgresql.org/download/)
 
 ## PG Admin
-PG Admin on ilmainen hallintatyökalu PostgreSQL-tietokantapalvelinten hallintaan. Sovelluksessa on runsaasti virheitä ja siitä syystä sitä kannattaa päivittää aina, kun ojelma ilmoittaa uudesta päivityksestä.
+PG Admin on ilmainen hallintatyökalu PostgreSQL-tietokantapalvelinten hallintaan. Sovelluksessa on runsaasti virheitä ja siitä syystä sitä kannattaa päivittää aina, kun ojelma ilmoittaa uudesta päivityksestä. Tietokantayhteyden määritittely näyttää seuraavalta
+
+Hallintaohjelma piilottaa hakemistopuun oletuksena. sitätarvitaan kuitenkin kyselyissä tietokantaobjektien tuomisessa kyselyikkunaan. seb saa näkyviin muuttamalla asetukisa `file - preferences- Miscelanous - user Interfaces - layout - Classic`.
+
+## SQL power architect 
+Sovelukseen on alussa  lisättävä JDBC-ajurit lisätään ´.jar´-tiedostoina. lisäystä tapahtuu valikkoriviltä  ´`Connection - Connection manager -JDBC Drivers`. Ajureiden  lisäyksen jälkeen luodaan yhteys tietokantapalvelimeen  connection manager työkalulla 
+
+testaa aina luomisen jälkeen että yhteys toimii
