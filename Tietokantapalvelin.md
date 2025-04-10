@@ -19,6 +19,7 @@ lisätään rivi `listen_addresses = '*' `tiedostoon `postgresql.conf`. Debian-a
 HUOM!!! kun `.conf -tiedostoja on muokattu,palvelin on käynistettä uudelleen webmini stop ja star painikkeiden avulla
 
 #Hallintatyökalujen asentaminen
+
 Windows-asemaan asennetaan **PG admin4 [tästä osoitteesta](https://www.pgadmin.org/download/pgadmin-4-windows/).
 Jos koneessa on ennestään hallinta ohjelma se kannattaa poistaa kokonaisuudessaan ennen uuden version asentamista.
 suunnittelua varten asennetaan sql power architect - sovellus [tästä linkistä](https://bestofbi.com/architect-download/).koska itse palvelin on asennettu debian -alustalle tarvitaan Windows-ajurit. Java Database connector (JDBC)** ajurit mahdollistavat SQL power Artcitech -sovelluksen ja dBeaver** -monitietokantasovelluksen käyttämisen. Ajurit ladataan [Tästä](https://jdbc.postgresql.org/download/)
