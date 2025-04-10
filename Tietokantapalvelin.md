@@ -31,5 +31,11 @@ Hallintaohjelma piilottaa hakemistopuun oletuksena. sitätarvitaan kuitenkin kys
 
 ## SQL power architect 
 Sovelukseen on alussa  lisättävä JDBC-ajurit lisätään ´.jar´-tiedostoina. lisäystä tapahtuu valikkoriviltä  ´`Connection - Connection manager -JDBC Drivers`. Ajureiden  lisäyksen jälkeen luodaan yhteys tietokantapalvelimeen  connection manager työkalulla 
-
+Tähän kuva
 testaa aina luomisen jälkeen että yhteys toimii
+
+## DBeaver
+yhteys tietokantaan luodaan painike valikon "töpseli" painikkeen avulla. Tietokannan tyypiksi valitaan  PostgreSQL ja annetaan tietokannan yhteystiedot
+
+![image](https://github.com/user-attachments/assets/2616120b-ba98-43c2-92f7-65214238c06e)
+
