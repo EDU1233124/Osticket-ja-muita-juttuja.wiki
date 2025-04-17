@@ -59,12 +59,12 @@ Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri
 |---|---|
 `select` | Lukea tiedot
 `INSERT` | Lisätä tiedot
-`UPDATE` |
-`DELETE` |
+`UPDATE` | Muokata tiedot
+`DELETE` | Poistaa tiedot
 `TRUNCATE` |
 `CREATE` |
 `GRANT`|
-`
+`REFE
 `
 `
 
