@@ -47,3 +47,6 @@ yhteys tietokantaan luodaan painike valikon "töpseli" painikkeen avulla. Tietok
 ![image](https://github.com/user-attachments/assets/2616120b-ba98-43c2-92f7-65214238c06e)
 
 valitsemalla `show all databases`-ruudun  yhteys  näytää palvelimen kaikki tietokannat. Yhteyden toiminta varmistetaan  `Test Connection`- painikkeella.
+
+![image](https://github.com/user-attachments/assets/e8b0fd07-b54b-48ac-8a12-bfd336ff0560)
+
