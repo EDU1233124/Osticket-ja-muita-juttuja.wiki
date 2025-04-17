@@ -32,7 +32,14 @@ Hallintaohjelma piilottaa hakemistopuun oletuksena. sitätarvitaan kuitenkin kys
 ## SQL power architect 
 Sovelukseen on alussa  lisättävä JDBC-ajurit lisätään ´.jar´-tiedostoina. lisäystä tapahtuu valikkoriviltä  ´`Connection - Connection manager -JDBC Drivers`. Ajureiden  lisäyksen jälkeen luodaan yhteys tietokantapalvelimeen  connection manager työkalulla 
 Tähän kuva
-testaa aina luomisen jälkeen että yhteys toimii (test connection napilla) ajurit löytyy[postgresql.org](https://jdbc.postgresql.org/download/)
+testaa aina luomisen jälkeen että yhteys toimii (test connection napilla) jdbc ajurit löytyy[postgresql.org](https://jdbc.postgresql.org/download/)
+.Jos tietokanta palvelin  asennetaan **Windows-alustalle** ajurit asennetaan palvelimen asennusohjelman **Stack Builder** avulla. Jos asennusohjelmaa ei käytetä ajurit on asennettava käsin. ajurien latauslinkit ilmenevät seuraavasta taulukosta:
+| Ajurit | Latausosoite |
+|---|---|
+Java Databse Connector (JDBC) | https://jdbc.postgresql.org/download/
+.net (npgsql) | https://github.com/npgsql/npgsql/releases
+Open Database Connector (ODBC) |https://www.postgresql.org/ftp/odbc/releases/REL-17_00_0004/
+
 
 ## DBeaver
 yhteys tietokantaan luodaan painike valikon "töpseli" painikkeen avulla. Tietokannan tyypiksi valitaan  PostgreSQL ja annetaan tietokannan yhteystiedot
