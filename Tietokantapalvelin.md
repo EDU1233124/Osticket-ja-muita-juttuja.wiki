@@ -74,3 +74,4 @@ Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri
 
 Käyttöoikeudet kannattaa ensisijaisesti  määritellä käyttäjäryhmille  (roolleille, joilla ei ole Can login -oikeutta) ja liittää sitten yksittäiset käyttäjät näihin ryhmiin. DBeaver ei kuitenkaan tarjoa mahdollisuutta käyttäjien ryhmään lisääminen, vaan se on tehtävä PGAdmin sovelluksessa
 
+![image](https://github.com/user-attachments/assets/8c43ed6f-e32b-4887-9f8d-05bd621b595f)
