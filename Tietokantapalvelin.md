@@ -61,11 +61,11 @@ Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri
 `INSERT` | Lisätä tiedot
 `UPDATE` | Muokata tiedot
 `DELETE` | Poistaa tiedot
-`TRUNCATE` |
-`CREATE` |
-`GRANT`|
-`REFE
-`
-`
+`TRUNCATE` | Poistaa kaikki tiedot
+`CREATE` | Luoda tietokantaobjetit
+`GRANT`| Myöntää oikeuksia
+`REFERENCES`| määritellä relaatioobjektit
+`TRIGGER`| käyttää liipaisinta
+
 
 
