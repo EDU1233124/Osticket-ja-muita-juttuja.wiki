@@ -53,6 +53,8 @@ Tietokantatoihin liittyviä käyttöoikeuksia voidaan määritellä sekö koment
 
 ![image](https://github.com/user-attachments/assets/e8b0fd07-b54b-48ac-8a12-bfd336ff0560)
 
+Kuvan yläosassa olevat oikeudet mahdollistavat pääkäyttöoikeuksien antamisen (Super User). grete ROle oikeuden omaava käyttäjä voi tehdä uusia käyttäjätunnuksia ja ryhmiä. Create Database -oikeudet omaava käyttäjä voi luoda itseomia tietokantoja palvelimelle.Tietokannan luoja on ns.`OWNER`Jolla on tietokantaan taydet oikeudet. Replication oikeudet omaava käyttäjä voi tehdä tietokannasta kopioita toiselle tietokantapalvelimelle. Yleensä tämä oikeus antaa myös oikeuden  tehdä varmuuskopiointiua tietokannasta
+
 Sekä käyttäjälle että ryhmälle voidaan määritellä käyttöoikeuksia eri tietokantaobjekteihin. oikeudet ilmenevät seuraavasta tauloksta:
 
 | Nimitys | Oikeus |
