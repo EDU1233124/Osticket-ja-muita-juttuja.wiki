@@ -76,3 +76,34 @@ Käyttöoikeudet kannattaa ensisijaisesti  määritellä käyttäjäryhmille  (r
 
 ![image](https://github.com/user-attachments/assets/990b94e9-f6bb-46c1-825d-f0c4f8f03b26)
 
+Jos käyttäjä on  jo luotu DBeaver ohjelmassa, käyttäjätunnuns avataan PGAdmin-sovelluksessa ja sitä päästään muokkaamaan valitsemalla ominaisuudet(properties)hiiren 2-painikkeella. Ryhmäjäsenyydet ovat muokattavissa  **mermbership** välilehdessä.
+
+### Harjoitus
+Laiterekisteriä käyttävät sekä organisaation tietotekniset palvelut, johto ja taloushallinto. Luo ryhmät näitä ostoja varten. tarvittavat käyttöoikeudet ilmenevät seuraavasta taulukosta
+
+| Rooli | Kohde | Oikeudet |
+|---|---|---|
+Tietotekniset palvelut | Kaikki Taulut | RWM |
+Johto | Kaikki Taulut | r
+Taloushallinto | Laite-taulut,laitetyypit-taulu |R
+Liisa lipevä | Kaikki taulut | RD
+
+Oikeuslyhenteet:
+*R (Read) lukuoikeus
+*W (write) Kirjoitus oikeus
+*M (Modify) muokkaus oikeus
+*D (delete) poisto oikeus
+
+joissakin yhteyksissä käytetään myös lyhennettä CRUD, jossa  C on Create (luonti), R read (luku), U update (päivitys/muokkaus), D delete (poista)
+
+Luo seuraavat käyttäjät:
+
+| Käyttäjä | Ryhmät joihin kuuluu |
+|---|---|
+Jakke häynä | Tietotekniset palvelut
+Calle keckelberg | Tietotekniset palvelut
+Harri herkkäusko | Johto
+Assi Kalma | Taloushallinto johto
+Tuittu Kiukkunen | Taloushallinto
+Liisa Lipevä | osasto
+
